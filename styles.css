@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background:rgb(209, 209, 209);
+    padding: 10px;
+
+}
+.todo-app{
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+.todo-app h2{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 14px;
+    font-size: 20px;
+}
+
+button{
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: #EF2C26;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 40px;
+
+}
+
+ul li{
+    list-style: none;
+    font-size: 25px;
+    font-weight: 400;
+    padding: 30px 8px 12px 45px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content: "\f111"; /* circle */
+    font-family: "Font Awesome 6 Free";
+    font-size: 25px;
+    font-weight: 400;
+    color: #111;
+    position: absolute;
+    left: 10px;
+    top: 35px;
+  
+}
+
+ul li.checked{
+     color: #555;
+     text-decoration: line-through;
+}
+ul li.checked::before{
+    content: "\f058"; /* check circle */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: red;
+
+}
+
+ul li span {
+    position: absolute;
+    right: 0;
+    top: 25px;
+    width: 40px;
+    height: 40px;
+    font-size: 30px ;
+    color: black;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover{
+    background: #edeef0;
+}
